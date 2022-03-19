@@ -27,6 +27,19 @@ $ cd oxdork
 $ pip install -r requirements.txt
 ```
 
+### Install from PyPI ###
+**Linux**
+```
+$ sudo pip install oxdork
+```
+
+**Termux**
+```
+$ pip install oxdork
+```
+
+
+
 
 
 
