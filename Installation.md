@@ -15,7 +15,7 @@ $ sudo pip install -r requirements.txt
 ```
 $ sudo chmod +x oxdork
 ```
-
+***
 
 ### Install from PyPI ###
 ```
