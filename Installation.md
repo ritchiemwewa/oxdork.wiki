@@ -1,25 +1,41 @@
 # INSTALLATION
-### Clone from Github ###
+## Install from PyPI
 ```
-$ sudo git clone https://github.com/rly0nheart/oxdork.git
-```
-
-```
-$ sudo cd oxdork
+pip install oxdork
 ```
 
+
+## Build from source
+**1.** Clone repository
 ```
-$ sudo pip install -r requirements.txt
+git clone https://github.com/rly0nheart/oxdork.git
 ```
 
+**2.** Move to oxdork directory
 ```
-$ sudo chmod +x oxdork
+cd oxdork
 ```
-***
 
-### Install from PyPI ###
+**3.** Build project
 ```
-$ sudo pip install oxdork
+python -m build
+```
+### Note
+> If you don't have the `build` package, you can install it with `pip install build`
+
+You should be able to see the following message at the end on the output
+
+*Successfully built oxdork-*version*.tar.gz and oxdork-*version*-py3-none-any.whl*
+
+**4.** Now install the `.whl` file
+### Windows
+```
+pip install .\dist\oxdork-*version*-py3-none-any.whl
+```
+
+### Linux
+```
+pip install dist/*.whl
 ```
 
 
